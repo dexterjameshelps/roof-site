@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ApexShield Roofing | Edmonton's Premier Roofing Company</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav class="nav" id="mainNav">
+    <div class="nav__inner container">
+      <a href="index.html" class="nav__logo">
+        <span class="nav__logo-icon">▲</span>
+        <span>APEXSHIELD</span>
+        <span class="nav__logo-sub">ROOFING</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="index.html" class="nav__link active">Home</a></li>
+        <li><a href="services.html" class="nav__link">Services</a></li>
+        <li><a href="about.html" class="nav__link">About</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a href="tel:7804561234" class="nav__phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          (780) 456-1234
+        </a>
+        <a href="contact.html" class="btn btn--cta">Free Estimate</a>
+      </div>
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobileMenu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="tel:7804561234" class="btn btn--cta" style="margin-top:1rem;display:inline-block;">(780) 456-1234</a>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&auto=format&fit=crop&q=80" alt="Professional roofing work in Edmonton" class="hero__img" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content container">
+      <div class="hero__badge animate-fade-up">Edmonton's #1 Rated Roofer · Since 2001</div>
+      <h1 class="hero__headline">
+        <span class="animate-word" style="--delay:0.1s">Edmonton's</span>
+        <span class="animate-word hero__headline--accent" style="--delay:0.25s">Harshest</span>
+        <span class="animate-word" style="--delay:0.4s">Winters</span><br />
+        <span class="animate-word" style="--delay:0.55s">Demand</span>
+        <span class="animate-word hero__headline--accent" style="--delay:0.7s">Stronger</span>
+        <span class="animate-word" style="--delay:0.85s">Roofs.</span>
+      </h1>
+      <p class="hero__sub animate-fade-up" style="--delay:1s">
+        Hail. Snow loads. Freeze-thaw. We've engineered solutions for every Edmonton extreme — backed by a lifetime workmanship warranty.
+      </p>
+      <div class="hero__ctas animate-fade-up" style="--delay:1.1s">
+        <a href="contact.html" class="btn btn--cta btn--lg">Get Free Roof Inspection</a>
+        <a href="services.html" class="btn btn--outline btn--lg">View Our Work</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TRUST BAR
+  ============================================================ -->
+  <section class="trust-bar">
+    <div class="trust-bar__inner container">
+      <div class="trust-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <strong>4.9 Stars</strong>
+        <span>Google Reviews</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <strong>BBB A+</strong>
+        <span>Accredited Business</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        <strong>23+ Years</strong>
+        <span>Serving Edmonton</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+        <strong>Lifetime</strong>
+        <span>Workmanship Warranty</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        <strong>2,400+</strong>
+        <span>Roofs Completed</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICES OVERVIEW
+  ============================================================ -->
+  <section class="section services-overview" id="services">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">What We Do</span>
+        <h2 class="section__title">Built for<br /><em>Edmonton's Climate</em></h2>
+        <p class="section__desc">Every service engineered to withstand -40°C winters, heavy snow loads, and unpredictable Alberta hail.</p>
+      </div>
+      <div class="services-grid">
+        <a href="services.html" class="service-card" data-animate="fade-up" style="--delay:0.1s">
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>Residential Roofing</h3>
+          <p>Asphalt, metal, and flat roof systems designed for Edmonton's freeze-thaw extremes. IKO & GAF certified installers.</p>
+          <span class="service-card__link">Learn More →</span>
+        </a>
+        <a href="services.html" class="service-card" data-animate="fade-up" style="--delay:0.2s">
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+          </div>
+          <h3>Commercial Roofing</h3>
+          <p>TPO, EPDM, and modified bitumen systems for flat and low-slope commercial buildings across the Edmonton region.</p>
+          <span class="service-card__link">Learn More →</span>
+        </a>
+        <a href="services.html" class="service-card service-card--featured" data-animate="fade-up" style="--delay:0.3s">
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </div>
+          <span class="service-card__tag">24/7 Emergency</span>
+          <h3>Emergency Repairs</h3>
+          <p>Storm damage, ice dam leaks, sudden blow-offs — our rapid response crews are deployed across Edmonton within hours.</p>
+          <span class="service-card__link">Call Now →</span>
+        </a>
+        <a href="services.html" class="service-card" data-animate="fade-up" style="--delay:0.4s">
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+          </div>
+          <h3>Siding & Gutters</h3>
+          <p>Complete exterior protection: vinyl siding, Hardie board, eavestrough installation and seamless gutter systems.</p>
+          <span class="service-card__link">Learn More →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WHY US
+  ============================================================ -->
+  <section class="section why-us" id="why-us">
+    <div class="container">
+      <div class="why-us__grid">
+        <div class="why-us__stats">
+          <span class="section__label">By The Numbers</span>
+          <div class="stat-block">
+            <div class="stat-item">
+              <span class="stat-number" data-count="2400">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Roofs Completed</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="23">0</span><span class="stat-suffix"> Yrs</span>
+              <span class="stat-label">In Business</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="98">0</span><span class="stat-suffix">%</span>
+              <span class="stat-label">Client Satisfaction</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="4">0</span><span class="stat-suffix">hr</span>
+              <span class="stat-label">Emergency Response</span>
+            </div>
+          </div>
+        </div>
+        <div class="why-us__copy">
+          <span class="section__label">Why ApexShield</span>
+          <h2 class="section__title">Edmonton-Hardened.<br /><em>Warranty-Backed.</em></h2>
+          <p>We didn't learn roofing in a mild climate. Every technique, every material choice, and every installation standard at ApexShield was developed specifically for what Edmonton throws at a roof — from -45°C deep freeze to +30°C UV summer blazers, and everything in between.</p>
+          <p>Our crews are year-round Edmonton tradespeople. We don't sub-contract, we don't disappear after the job, and we back every installation with a written lifetime workmanship warranty — transferable to new owners.</p>
+          <div class="why-us__badges">
+            <div class="badge">IKO<br /><small>Certified</small></div>
+            <div class="badge">GAF<br /><small>Master Elite</small></div>
+            <div class="badge">WCB<br /><small>Insured</small></div>
+            <div class="badge">BBB<br /><small>A+ Rated</small></div>
+          </div>
+          <a href="about.html" class="btn btn--secondary">Our Story →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROCESS
+  ============================================================ -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">How It Works</span>
+        <h2 class="section__title">Simple Process.<br /><em>Zero Surprises.</em></h2>
+      </div>
+      <div class="process__steps">
+        <div class="process-step" data-animate="slide-in" style="--delay:0.1s">
+          <div class="process-step__number">01</div>
+          <div class="process-step__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </div>
+          <h3>Inspect</h3>
+          <p>Free, no-obligation roof inspection with a full written report and photo documentation.</p>
+        </div>
+        <div class="process__connector"></div>
+        <div class="process-step" data-animate="slide-in" style="--delay:0.2s">
+          <div class="process-step__number">02</div>
+          <div class="process-step__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          </div>
+          <h3>Quote</h3>
+          <p>Transparent, itemized estimate. No hidden costs, no pressure. We walk you through every line.</p>
+        </div>
+        <div class="process__connector"></div>
+        <div class="process-step" data-animate="slide-in" style="--delay:0.3s">
+          <div class="process-step__number">03</div>
+          <div class="process-step__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3>Install</h3>
+          <p>Our certified crews complete the work on schedule. Site fully cleaned and inspected at completion.</p>
+        </div>
+        <div class="process__connector"></div>
+        <div class="process-step" data-animate="slide-in" style="--delay:0.4s">
+          <div class="process-step__number">04</div>
+          <div class="process-step__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          </div>
+          <h3>Guarantee</h3>
+          <p>Lifetime workmanship warranty issued in writing. We're here for the life of your roof.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       GALLERY
+  ============================================================ -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">Our Work</span>
+        <h2 class="section__title">Recent<br /><em>Edmonton Projects</em></h2>
+      </div>
+      <div class="gallery__grid">
+        <div class="gallery-item gallery-item--tall" data-animate="fade-up" style="--delay:0.1s">
+          <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&auto=format&fit=crop&q=75" alt="Residential roof replacement Edmonton" loading="lazy" />
+          <div class="gallery-item__overlay">
+            <span>Residential · Windermere</span>
+            <strong>Asphalt Shingle Replacement</strong>
+          </div>
+        </div>
+        <div class="gallery-item" data-animate="fade-up" style="--delay:0.15s">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&auto=format&fit=crop&q=75" alt="Commercial flat roof Edmonton" loading="lazy" />
+          <div class="gallery-item__overlay">
+            <span>Commercial · Sherwood Park</span>
+            <strong>TPO Flat Roof System</strong>
+          </div>
+        </div>
+        <div class="gallery-item" data-animate="fade-up" style="--delay:0.2s">
+          <img src="https://images.unsplash.com/photo-1590725140246-20acddc1ec6d?w=600&auto=format&fit=crop&q=75" alt="Metal roofing Edmonton" loading="lazy" />
+          <div class="gallery-item__overlay">
+            <span>Residential · St. Albert</span>
+            <strong>Standing Seam Metal Roof</strong>
+          </div>
+        </div>
+        <div class="gallery-item" data-animate="fade-up" style="--delay:0.25s">
+          <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=600&auto=format&fit=crop&q=75" alt="Roof repair Edmonton" loading="lazy" />
+          <div class="gallery-item__overlay">
+            <span>Emergency · Downtown</span>
+            <strong>Hail Damage Repair</strong>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item--wide" data-animate="fade-up" style="--delay:0.3s">
+          <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=900&auto=format&fit=crop&q=75" alt="New home roofing Edmonton" loading="lazy" />
+          <div class="gallery-item__overlay">
+            <span>New Build · Glenora</span>
+            <strong>Full New Construction Roof</strong>
+          </div>
+        </div>
+      </div>
+      <div class="section__cta">
+        <a href="services.html" class="btn btn--secondary">View Full Portfolio →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIALS
+  ============================================================ -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">Client Reviews</span>
+        <h2 class="section__title">What Edmonton<br /><em>Homeowners Say</em></h2>
+      </div>
+      <div class="testimonials__carousel" id="testimonialCarousel">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>"After the hailstorm in June, I called three roofers. ApexShield was on my roof within 4 hours for an assessment. The whole replacement was done in 2 days — neat, fast, and exactly what was quoted. My Glenora neighbours have already asked for their number."</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">MR</div>
+              <div>
+                <strong>Mark R.</strong>
+                <span>Glenora, Edmonton</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>"We had a persistent ice dam issue every winter for 5 years. Every other contractor put a bandage on it. ApexShield completely re-engineered our insulation and ventilation alongside the new roof. First winter with zero leaks. Finally."</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">SL</div>
+              <div>
+                <strong>Sandra L.</strong>
+                <span>Riverbend, Edmonton</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>"Used ApexShield for our commercial strip mall in Sherwood Park. Project manager communicated daily, tenants weren't disrupted, and the TPO membrane installation was textbook perfect. Highly recommend for commercial work."</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">DC</div>
+              <div>
+                <strong>Dave C.</strong>
+                <span>Sherwood Park, AB</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>"The crew showed up on time every day, the site was cleaned at the end of each day, and the foreman walked me through everything. It's the kind of professional experience you don't expect from a roofing contractor but absolutely should."</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">JT</div>
+              <div>
+                <strong>Janet T.</strong>
+                <span>Terwillegar, Edmonton</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonials__controls">
+        <button class="carousel-btn carousel-btn--prev" id="carouselPrev" aria-label="Previous">←</button>
+        <div class="carousel-dots" id="carouselDots"></div>
+        <button class="carousel-btn carousel-btn--next" id="carouselNext" aria-label="Next">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICE AREA
+  ============================================================ -->
+  <section class="section service-area" id="area">
+    <div class="container">
+      <div class="service-area__grid">
+        <div class="service-area__copy">
+          <span class="section__label">Where We Work</span>
+          <h2 class="section__title">Proudly Serving<br /><em>Greater Edmonton</em></h2>
+          <p>Our crews are deployed across Edmonton and surrounding communities — from St. Albert to Leduc, Sherwood Park to Spruce Grove.</p>
+          <div class="area-tags">
+            <span class="area-tag">Edmonton (All Zones)</span>
+            <span class="area-tag">St. Albert</span>
+            <span class="area-tag">Sherwood Park</span>
+            <span class="area-tag">Spruce Grove</span>
+            <span class="area-tag">Leduc</span>
+            <span class="area-tag">Fort Saskatchewan</span>
+            <span class="area-tag">Beaumont</span>
+            <span class="area-tag">Stony Plain</span>
+            <span class="area-tag">Devon</span>
+            <span class="area-tag">Nisku</span>
+          </div>
+          <a href="contact.html" class="btn btn--cta" style="margin-top:1.5rem">Check My Area →</a>
+        </div>
+        <div class="service-area__map">
+          <div class="map-placeholder">
+            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <p>Greater Edmonton Service Area</p>
+            <span>50+ km radius · All communities served</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA BANNER
+  ============================================================ -->
+  <section class="cta-banner">
+    <div class="cta-banner__bg">
+      <img src="https://images.unsplash.com/photo-1625240432479-68fec8bbc7fb?w=1600&auto=format&fit=crop&q=70" alt="Roofing background" />
+      <div class="cta-banner__overlay"></div>
+    </div>
+    <div class="container cta-banner__content">
+      <h2>Your Roof Has One Job.<br /><em>Don't Leave It To Chance.</em></h2>
+      <p>Get a free, no-obligation roof inspection from Edmonton's most trusted roofing crew. Available 7 days a week.</p>
+      <div class="cta-banner__actions">
+        <a href="contact.html" class="btn btn--cta btn--lg btn--pulse">Schedule Free Inspection</a>
+        <a href="tel:7804561234" class="btn btn--outline-white btn--lg">(780) 456-1234</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="footer__top container">
+      <div class="footer__brand">
+        <a href="index.html" class="nav__logo">
+          <span class="nav__logo-icon">▲</span>
+          <span>APEXSHIELD</span>
+          <span class="nav__logo-sub">ROOFING</span>
+        </a>
+        <p>Edmonton's trusted roofing specialists since 2001. Licensed, insured, and backed by a lifetime workmanship warranty.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="Google">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__nav">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Residential Roofing</a></li>
+          <li><a href="services.html">Commercial Roofing</a></li>
+          <li><a href="services.html">Emergency Repairs</a></li>
+          <li><a href="services.html">Siding & Gutters</a></li>
+          <li><a href="services.html">Roof Inspections</a></li>
+        </ul>
+      </div>
+      <div class="footer__nav">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html#team">Our Team</a></li>
+          <li><a href="index.html#gallery">Project Gallery</a></li>
+          <li><a href="index.html#testimonials">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__contact">
+        <h4>Contact Us</h4>
+        <ul>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+            <a href="tel:7804561234">(780) 456-1234</a>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="/cdn-cgi/l/email-protection#7910171f163918091c010a11101c151d571a18"><span class="__cf_email__" data-cfemail="1e777078715e7f6e7b666d76777b727a307d7f">[email&#160;protected]</span></a>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Edmonton, AB · Greater Area</span>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Mon–Sat: 7AM–7PM</span>
+          </li>
+        </ul>
+        <div class="footer__license">
+          <small>AB License #RF-20011 · WCB Insured · Fully Bonded</small>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <p>&copy; 2024 ApexShield Roofing Ltd. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
